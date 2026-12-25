@@ -1,0 +1,4 @@
+.sazm-rate-card{overflow-x:auto;margin:0 0 1.5em}
+.sazm-rate-card table{width:100%;border-collapse:collapse}
+.sazm-rate-card th,.sazm-rate-card td{padding:.5em .75em;border-bottom:1px solid rgba(127,127,127,.3);text-align:left;vertical-align:middle}
+.sazm-rate-card img{max-width:96px;height:auto;display:block}
